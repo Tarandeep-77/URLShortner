@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <h1>Welcome to URL Shortener</h1>
+
+  <form id="shorten-form">
+    <!-- URL Form -->
+<input type="text" id="urlInput" placeholder="Enter URL">
+<button id="shortenBtn">Short URL</button>
+
+<!-- This is where the output will appear -->
+<div id="output" style="margin-top: 20px; font-family: Arial;">
+  <table border="1" id="urlTable">
+  <thead>
+    <tr>
+      <th>Original URL</th>
+      <th>Short URL</th>
+      <th>Clicks</th>
+    </tr>
+  </thead>
+  <tbody id="urlTableBody">
+    <!-- rows will be added here -->
+  </tbody>
+</table>
+    <!-- <strong id="clicksDisplay">Clicks:</strong> ${analyticsData.totalClicks} -->
+
+  <!-- dynamically inserted -->
+</div>
+
+</form>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 1rem;
+}
+h1{
+  text-align: center;
+}
+
+#shorten-form{
+  height: 400px;
+  width: 420px;
+  background-color: black;
+  margin-left: 410px;
+  border-radius: 9px;
+  padding: 10px;
+  color: black;
+}
+
+#urlInput{
+  width: 286px;
+}
+
+table {
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+  width: 90%;
+  color: white;
+}
+
+th, td {
+  border-bottom: 1px solid #ccc;
+  border-left: none; 
+  border-right: none;
+  padding: 8px 12px;
+}
+
+
+th {
+  background-color: white;
+  color: black;
+}
+
+a {
+  color: #1a0dab;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
